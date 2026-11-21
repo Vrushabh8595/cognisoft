@@ -1,0 +1,598 @@
+[
+ {
+  "slug": "ats-friendly-it-resume-guide",
+  "seo_title": "How to Write an ATS-Friendly IT Resume | CogniSoft",
+  "title": "How to Write an ATS-Friendly IT Resume That Gets Interviews",
+  "desc": "A practical guide to building an ATS-friendly resume for IT roles: format, keywords, achievement bullets and the mistakes that get resumes filtered out.",
+  "category": "Career Advice",
+  "date": "2026-11-18",
+  "read": 7,
+  "answer": "An ATS-friendly IT resume uses a simple single-column layout, standard section headings, keywords copied from the job description, and achievement bullets that show measurable impact. Save it as .docx or text-based PDF, avoid tables, images and headers/footers, and tailor the skills and summary for every application.",
+  "takeaways": [
+   "Use one column, standard headings and a text-based file — no tables, graphics or text boxes.",
+   "Mirror the exact skill names used in the job description (e.g. “Azure DevOps”, not just “CI/CD”).",
+   "Write bullets as action + technology + measurable result.",
+   "Tailor the summary and skills section for each role instead of sending one generic resume."
+  ],
+  "sections": [
+   [
+    "What an ATS actually does",
+    "<p>An applicant tracking system (ATS) stores every application a company receives and lets recruiters search and rank candidates. When a recruiter searches for “Java Spring Boot microservices,” the ATS surfaces resumes that contain those terms in readable text. If your resume can't be parsed — or doesn't contain the language the recruiter searches for — a qualified profile can stay invisible.</p>\n<p>That's why resume preparation is the first step in our <a href=\"/job-seekers\">preparation-to-placement program</a>: the best experience in the world doesn't help if software can't read it.</p>"
+   ],
+   [
+    "Format rules that keep your resume readable",
+    "<ul>\n<li><strong>Single column.</strong> Multi-column templates often get read left-to-right across columns, scrambling your dates and titles.</li>\n<li><strong>Standard headings.</strong> Use “Summary,” “Skills,” “Experience,” “Education,” “Certifications.” Creative headings confuse parsers.</li>\n<li><strong>No tables, text boxes, icons or images.</strong> Skill bars and logos add nothing a parser can read.</li>\n<li><strong>Contact details in the body,</strong> not in the document header or footer.</li>\n<li><strong>File type:</strong> .docx or a text-based PDF exported from Word or Google Docs — never a scanned image.</li>\n</ul>"
+   ],
+   [
+    "Find and use the right keywords",
+    "<p>Open the job description and highlight every tool, language, framework, methodology and certification. Then make sure the ones you genuinely have appear in your resume <em>using the same wording</em>. If the posting says “Amazon Web Services (AWS),” include both forms once. If it asks for “Agile/Scrum,” say so explicitly rather than assuming “sprint planning” is enough.</p>\n<p>Place keywords where they carry weight: in the summary, the skills section, and inside experience bullets that show you used them. Keyword stuffing in white text or long unlabelled lists is easy for recruiters to spot and hurts credibility.</p>"
+   ],
+   [
+    "Write achievement bullets, not duty lists",
+    "<p>Recruiters skim. Each bullet should answer: <em>what did you do, with what, and what changed?</em></p>\n<ul>\n<li>Weak: “Responsible for building APIs.”</li>\n<li>Strong: “Built 14 REST APIs in Spring Boot that cut order-processing time from 6 minutes to 40 seconds.”</li>\n</ul>\n<p>Numbers don't have to be revenue. Response times, users supported, tickets closed, deployment frequency, test coverage and cost savings all show impact.</p>"
+   ],
+   [
+    "A quick pre-submit checklist",
+    "<ol>\n<li>Job title in your summary matches the role you're applying for.</li>\n<li>Top 8–12 required skills from the posting appear naturally in the document.</li>\n<li>Dates use a consistent format (e.g. “Jan 2024 – Present”).</li>\n<li>No spelling errors in technology names (it's “JavaScript,” “PostgreSQL,” “Kubernetes”).</li>\n<li>Length is proportional: one page early-career, two pages for most experienced professionals.</li>\n<li>Your LinkedIn profile tells the same story — see our <a href=\"/blog/linkedin-optimization-checklist-it-professionals\">LinkedIn optimization checklist</a>.</li>\n</ol>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Should my IT resume be one page or two?",
+    "One page is ideal for students and early-career candidates. Most professionals with 4+ years of relevant experience use two pages; go beyond that only for senior architect or leadership roles with extensive, relevant history."
+   ],
+   [
+    "Is a PDF or Word resume better for ATS?",
+    "Both work if the file is text-based. A .docx is the safest choice for older systems; a PDF exported from Word or Google Docs is fine for most modern ATS platforms. Never upload a scanned or image-only PDF."
+   ],
+   [
+    "Can CogniSoft prepare my resume?",
+    "Yes. Resume preparation is part of our career services for IT professionals, along with LinkedIn optimization, technical training, profile marketing and interview assistance. Email hr@cognisoftllc.com to get started."
+   ]
+  ]
+ },
+ {
+  "slug": "contract-vs-contract-to-hire-vs-direct-hire",
+  "seo_title": "Contract vs Contract-to-Hire vs Direct Hire (IT Staffing)",
+  "title": "Contract vs Contract-to-Hire vs Direct Hire: Which IT Staffing Model Fits?",
+  "desc": "Compare contract, contract-to-hire and direct-hire IT staffing models — cost, speed, risk and when each one makes sense for your team.",
+  "category": "Hiring & Staffing",
+  "date": "2026-11-14",
+  "read": 6,
+  "answer": "Choose contract staffing for short-term projects or skills you need quickly, contract-to-hire when you want to evaluate a person on the job before making a permanent offer, and direct hire for core long-term roles where retention and culture fit matter most. Many companies mix all three.",
+  "takeaways": [
+   "Contract: fastest to start, flexible, ideal for projects and peaks in demand.",
+   "Contract-to-hire: lowers hiring risk by letting both sides test the fit first.",
+   "Direct hire: best for core, long-term roles and building institutional knowledge.",
+   "The right model depends on duration, budget, urgency and how critical the role is."
+  ],
+  "sections": [
+   [
+    "Contract staffing",
+    "<p>With contract staffing, a professional works on your project for a defined period while the staffing partner handles sourcing and screening. It's the go-to model when you need a specialist quickly — a Salesforce developer for a migration, extra QA engineers before a release, or a data engineer for a six-month pipeline build.</p>\n<p><strong>Best for:</strong> fixed-length projects, seasonal peaks, niche skills you don't need permanently, and situations where headcount approval is slow.</p>"
+   ],
+   [
+    "Contract-to-hire",
+    "<p>Contract-to-hire starts as a contract engagement with the intention of converting the person to a full-time employee after an agreed period, often three to six months. Both sides get to evaluate the fit on real work before committing.</p>\n<p><strong>Best for:</strong> roles where technical skill is easy to test but team fit is harder to predict, and for companies that want to reduce the cost of a mis-hire.</p>"
+   ],
+   [
+    "Direct hire",
+    "<p>In a direct-hire search, the staffing partner sources, screens and presents candidates, and you hire the selected person onto your payroll from day one. It takes longer than contract staffing but builds a stable core team.</p>\n<p><strong>Best for:</strong> leadership roles, architects, long-term product engineers and any position where retained knowledge is a competitive advantage.</p>"
+   ],
+   [
+    "Side-by-side comparison",
+    "<div class=\"table-wrap\"><table>\n<thead><tr><th></th><th>Contract</th><th>Contract-to-hire</th><th>Direct hire</th></tr></thead>\n<tbody>\n<tr><td>Speed to start</td><td>Fastest</td><td>Fast</td><td>Slower</td></tr>\n<tr><td>Commitment</td><td>Project-based</td><td>Trial, then permanent</td><td>Permanent</td></tr>\n<tr><td>Hiring risk</td><td>Low</td><td>Lowest</td><td>Higher</td></tr>\n<tr><td>Best for</td><td>Projects &amp; peaks</td><td>Uncertain fit</td><td>Core roles</td></tr>\n</tbody></table></div>"
+   ],
+   [
+    "How to decide",
+    "<p>Ask four questions: How long will we need this skill? How urgently? How critical is long-term knowledge in this seat? And how confident are we about the profile we need? If the answers are “short, urgent, low, unsure,” start with contract. If they're “long, not urgent, high, confident,” go direct hire. Everything in between is a strong case for contract-to-hire.</p>\n<p>CogniSoft supports all three models — plus <a href=\"/staffing\">dedicated teams</a> — so you can change approach as your needs evolve.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "What is contract-to-hire in IT staffing?",
+    "Contract-to-hire is an arrangement where an IT professional first works on contract for a set period, typically three to six months, and is then offered a permanent position if both the company and the professional agree it is a good fit."
+   ],
+   [
+    "Which staffing model is cheapest?",
+    "It depends on duration. Contract staffing has a higher hourly cost but no long-term commitment, which is often cheaper for short projects. Direct hire costs more up front but is usually more economical for roles you will need for years."
+   ],
+   [
+    "Does CogniSoft offer all three models?",
+    "Yes — contract, contract-to-hire, direct hire and dedicated teams. Share your requirement at hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "linkedin-optimization-checklist-it-professionals",
+  "seo_title": "LinkedIn Optimization Checklist for IT Professionals",
+  "title": "LinkedIn Optimization Checklist for IT Professionals",
+  "desc": "A step-by-step LinkedIn checklist for developers, analysts and IT professionals to get found by recruiters: headline, about, skills, experience and activity.",
+  "category": "Career Advice",
+  "date": "2026-11-10",
+  "read": 6,
+  "answer": "To optimize LinkedIn as an IT professional, write a keyword-rich headline with your target role and core stack, add a professional photo and banner, write an About section that explains the problems you solve, list achievements under each role, add your top skills in the order recruiters search, turn on Open to Work for recruiters, and post or comment regularly in your field.",
+  "takeaways": [
+   "Your headline is your most-searched field — include your target title and 3–5 core technologies.",
+   "Recruiters filter by skills, location and open-to-work status; complete all three.",
+   "Your experience should match your resume but read more conversationally.",
+   "Consistent activity keeps your profile visible in recruiter searches."
+  ],
+  "sections": [
+   [
+    "1. Headline: say what you do and what you use",
+    "<p>Default headlines repeat your current job title. Instead, use your target role and stack: “Senior Data Engineer | Python · Spark · Airflow · AWS | Building reliable data pipelines.” That line appears in every search result and comment you make.</p>"
+   ],
+   [
+    "2. Photo, banner and custom URL",
+    "<p>A clear, well-lit headshot and a simple banner (your stack, a tagline, or a city skyline) make your profile look maintained. Change your public URL to something like <code>linkedin.com/in/firstname-lastname</code> and use it on your resume.</p>"
+   ],
+   [
+    "3. About section that answers “why you?”",
+    "<p>Write three short paragraphs: what you specialize in, two or three accomplishments with numbers, and what kind of role or project you want next. Finish with a line listing your main technologies — it doubles as keywords.</p>"
+   ],
+   [
+    "4. Experience, skills and certifications",
+    "<ul>\n<li>Under each role, add 3–5 achievement bullets (reuse your best resume bullets).</li>\n<li>Pin your top three skills — the ones in the job titles you want.</li>\n<li>Add certifications with credential IDs (AWS, Azure, Salesforce, Scrum).</li>\n<li>Request two or three recommendations from managers or teammates.</li>\n</ul>"
+   ],
+   [
+    "5. Signals recruiters filter on",
+    "<p>Set “Open to work” visible to recruiters only if you're employed, and fill in job titles, locations, remote preference and start date. Recruiters frequently filter by these fields before they ever read a profile.</p>"
+   ],
+   [
+    "6. Stay active",
+    "<p>Comment thoughtfully on posts in your field, share what you're learning, or post a short write-up of a project. Activity keeps you higher in search and gives hiring managers something to talk about in interviews.</p>\n<p>LinkedIn optimization is one of our <a href=\"/job-seekers\">career services</a>, alongside resume preparation and profile marketing.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Does LinkedIn optimization really help IT job seekers?",
+    "Yes. Recruiters search LinkedIn by title, skills and location, so a complete, keyword-rich profile appears in more searches and converts more of those views into messages."
+   ],
+   [
+    "Should I turn on the Open to Work banner?",
+    "If you are not currently employed, the public banner can help. If you are employed, set Open to Work to be visible to recruiters only."
+   ],
+   [
+    "Can CogniSoft optimize my LinkedIn profile?",
+    "Yes, LinkedIn optimization is included in our career services for IT professionals. Contact hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "technical-interview-preparation-mock-interviews",
+  "seo_title": "Technical Interview Prep: Mock Interview Playbook | CogniSoft",
+  "title": "Technical Interview Preparation: A Mock Interview Playbook",
+  "desc": "How to prepare for IT technical interviews with mock interviews: coding rounds, system design, behavioural questions and the STAR method.",
+  "category": "Career Advice",
+  "date": "2026-11-06",
+  "read": 8,
+  "answer": "Prepare for a technical interview by studying the job description, reviewing core concepts for your stack, practising problems out loud under time limits, preparing 5–6 STAR stories for behavioural questions, and doing at least two realistic mock interviews with feedback before the real one.",
+  "takeaways": [
+   "Most technical interviews mix coding, concept, system-design and behavioural rounds.",
+   "Practise out loud — explaining your reasoning matters as much as the answer.",
+   "Prepare STAR stories (Situation, Task, Action, Result) for common behavioural questions.",
+   "Mock interviews with honest feedback are the fastest way to improve."
+  ],
+  "sections": [
+   [
+    "Know which rounds to expect",
+    "<p>Ask the recruiter about the format. A typical IT interview loop includes a screening call, one or two technical rounds (coding or practical exercises), a system-design or architecture discussion for mid-level and senior roles, and a behavioural or managerial round.</p>"
+   ],
+   [
+    "Coding and concept rounds",
+    "<ul>\n<li>Review fundamentals for your stack — e.g. OOP, collections and concurrency for Java; SQL joins and window functions for data roles.</li>\n<li>Practise problems with a timer and talk through your approach before writing code.</li>\n<li>Clarify requirements and edge cases first; interviewers reward structured thinking.</li>\n<li>After solving, discuss complexity and how you'd test it.</li>\n</ul>"
+   ],
+   [
+    "System design for experienced candidates",
+    "<p>Start with requirements and scale, sketch the high-level components, then go deeper on data storage, APIs, caching, and failure handling. State trade-offs explicitly — “I'd choose a queue here to absorb spikes, at the cost of eventual consistency.”</p>"
+   ],
+   [
+    "Behavioural questions with the STAR method",
+    "<p>Prepare five or six stories that you can adapt: a difficult bug, a conflict with a teammate, a missed deadline, a time you led an initiative, and a time you learned something fast. Structure each as Situation, Task, Action, Result — and keep the Action about what <em>you</em> did.</p>"
+   ],
+   [
+    "How to run a useful mock interview",
+    "<ol>\n<li>Use a real job description and a realistic time limit.</li>\n<li>Have the interviewer ask follow-ups, not just the first question.</li>\n<li>Record or take notes, then review: clarity, structure, correctness, confidence.</li>\n<li>Repeat with the weak areas until your answers feel natural.</li>\n</ol>\n<p>Interview preparation and mock interviews are step six of our <a href=\"/job-seekers\">roadmap from preparation to placement</a>.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "How many mock interviews should I do?",
+    "At least two before an important interview — one to find gaps and one to confirm improvement. Candidates changing careers or returning after a break often benefit from more."
+   ],
+   [
+    "What is the STAR method?",
+    "STAR stands for Situation, Task, Action, Result. It is a structure for answering behavioural questions with a short, specific story that shows what you did and what changed because of it."
+   ],
+   [
+    "Does CogniSoft offer mock interviews?",
+    "Yes. Interview assistance, including mock interviews and personalised feedback, is part of our career services. Email hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "how-long-to-hire-software-developer",
+  "seo_title": "How Long Does It Take to Hire a Software Developer?",
+  "title": "How Long Does It Take to Hire a Software Developer — and How to Speed It Up",
+  "desc": "Understand each stage of hiring a software developer, where time is lost, and practical ways employers and staffing partners shorten time-to-hire.",
+  "category": "Hiring & Staffing",
+  "date": "2026-11-02",
+  "read": 6,
+  "answer": "Hiring a software developer typically takes several weeks from opening the role to the start date, with most delay coming from unclear requirements, slow scheduling between interview rounds, and notice periods. You can speed it up with a precise job brief, a short structured interview loop, fast feedback, and a staffing partner who already has screened candidates.",
+  "takeaways": [
+   "Time-to-hire is mostly lost between stages, not inside them.",
+   "A clear brief (must-haves vs nice-to-haves) prevents restarting the search.",
+   "Limit the loop to 2–3 focused rounds and give feedback within 48 hours.",
+   "Contract or contract-to-hire models can get someone productive sooner."
+  ],
+  "sections": [
+   [
+    "The stages of a developer hire",
+    "<ol>\n<li><strong>Requirement definition</strong> — role, level, stack, budget, location.</li>\n<li><strong>Sourcing</strong> — job posts, referrals, networks and staffing partners.</li>\n<li><strong>Screening</strong> — resume review and an initial call.</li>\n<li><strong>Interviews</strong> — technical and team rounds.</li>\n<li><strong>Offer and acceptance</strong> — negotiation and paperwork.</li>\n<li><strong>Notice period and onboarding</strong> — often the longest single wait.</li>\n</ol>"
+   ],
+   [
+    "Where time gets lost",
+    "<ul>\n<li>Vague requirements that change after the first candidates are interviewed.</li>\n<li>Calendar gaps of a week or more between rounds.</li>\n<li>Too many interviewers or rounds that repeat the same questions.</li>\n<li>Slow or missing feedback, causing strong candidates to accept other offers.</li>\n</ul>"
+   ],
+   [
+    "Seven ways to speed up hiring",
+    "<ol>\n<li>Write a one-page brief separating must-have from nice-to-have skills.</li>\n<li>Pre-book interview slots for the next two weeks.</li>\n<li>Use a structured scorecard so every interviewer evaluates the same things.</li>\n<li>Combine rounds where possible — e.g. technical and team fit in one session.</li>\n<li>Commit to feedback within 48 hours of each interview.</li>\n<li>Prepare the offer range in advance so you can move the same day.</li>\n<li>Work with a staffing partner that maintains a pipeline of pre-screened talent.</li>\n</ol>"
+   ],
+   [
+    "When to use contract staffing instead",
+    "<p>If the work can't wait for a full permanent search, a contract or <a href=\"/blog/contract-vs-contract-to-hire-vs-direct-hire\">contract-to-hire</a> engagement gets a qualified developer working while you decide on the long-term plan. Learn how our <a href=\"/staffing\">IT staffing services</a> work.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "What slows down developer hiring the most?",
+    "Gaps between interview rounds, changing requirements and slow feedback. Notice periods also add time after the offer is accepted."
+   ],
+   [
+    "How can a staffing agency reduce time-to-hire?",
+    "A staffing partner maintains networks of pre-screened professionals, handles initial screening and scheduling, and can offer contract options that start sooner than a permanent hire."
+   ],
+   [
+    "How do I share a requirement with CogniSoft?",
+    "Email the role, skills, location and timeline to hr@cognisoftllc.com or use the form on our staffing page."
+   ]
+  ]
+ },
+ {
+  "slug": "data-analyst-vs-data-scientist-vs-data-engineer",
+  "seo_title": "Data Analyst vs Data Scientist vs Data Engineer | CogniSoft",
+  "title": "Data Analyst vs Data Scientist vs Data Engineer: Roles, Skills and Career Paths",
+  "desc": "What data analysts, data scientists and data engineers actually do, the skills each role needs, and how to choose the right data career path.",
+  "category": "Career Advice",
+  "date": "2026-10-29",
+  "read": 7,
+  "answer": "Data engineers build and maintain the pipelines and platforms that move and store data; data analysts query and visualize that data to answer business questions; data scientists use statistics and machine learning to make predictions and build models. Analysts focus on SQL and BI tools, engineers on Python, SQL and cloud data platforms, and scientists on Python, statistics and ML.",
+  "takeaways": [
+   "Engineers make data available, analysts explain it, scientists predict with it.",
+   "SQL is the common foundation for all three roles.",
+   "Analyst roles are the most common entry point into data careers.",
+   "Move between roles by adding skills gradually — e.g. analyst → analytics engineer → data engineer."
+  ],
+  "sections": [
+   [
+    "Data analyst",
+    "<p>Data analysts turn data into answers: why sales dipped last quarter, which channel brings the best customers, where a process is slowing down. Daily work involves SQL queries, spreadsheets, and dashboards in tools like Power BI, Tableau or Looker, plus presenting findings to stakeholders.</p>\n<p><strong>Core skills:</strong> SQL, Excel, a BI tool, basic statistics, communication.</p>"
+   ],
+   [
+    "Data scientist",
+    "<p>Data scientists build models that predict or classify — churn risk, demand forecasts, fraud detection, recommendations. They design experiments, engineer features, train and evaluate models, and work with engineers to deploy them.</p>\n<p><strong>Core skills:</strong> Python, statistics, machine learning libraries, experimentation, SQL.</p>"
+   ],
+   [
+    "Data engineer",
+    "<p>Data engineers build the infrastructure everyone else relies on: ingestion pipelines, data warehouses and lakes, transformation jobs and data quality checks. They care about reliability, scale and cost.</p>\n<p><strong>Core skills:</strong> Python or Scala, advanced SQL, orchestration (e.g. Airflow), cloud data platforms, data modelling.</p>"
+   ],
+   [
+    "Which path should you choose?",
+    "<ul>\n<li>Enjoy explaining insights and working with business teams? Start as an <strong>analyst</strong>.</li>\n<li>Love maths, statistics and experimentation? Aim for <strong>data science</strong>.</li>\n<li>Prefer building systems and solving engineering problems? Choose <strong>data engineering</strong>.</li>\n</ul>\n<p>Whichever you pick, our <a href=\"/job-seekers\">technical training and profile marketing</a> help you position your experience for the role — and many of our placed candidates are data analysts, scientists and engineers.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Which data role is easiest to get into?",
+    "Data analyst roles are usually the most accessible entry point because they rely on SQL, spreadsheets and BI tools that can be learned relatively quickly."
+   ],
+   [
+    "Do data analysts need Python?",
+    "Not always. SQL and a BI tool cover many analyst roles, but Python is increasingly listed and makes it easier to move into data science or engineering."
+   ],
+   [
+    "Can CogniSoft help me move into a data career?",
+    "Yes — through technical training, resume and LinkedIn positioning, and marketing your profile to employers. Email hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "salesforce-developer-career-path",
+  "seo_title": "Salesforce Developer Career Path: Skills & Certifications",
+  "title": "Salesforce Developer Career Path: Skills, Certifications and Roles",
+  "desc": "A roadmap for becoming a Salesforce developer: Apex, LWC, integrations, certifications and how the career progresses to architect roles.",
+  "category": "Career Advice",
+  "date": "2026-10-25",
+  "read": 6,
+  "answer": "To become a Salesforce developer, learn the platform as an admin first, then Apex, SOQL and Lightning Web Components, earn the Platform Developer I certification, and build hands-on projects in a free Developer Edition org. Careers typically progress from developer to senior developer, technical lead and Salesforce architect.",
+  "takeaways": [
+   "Admin fundamentals come first — data model, security, automation.",
+   "Core developer skills: Apex, SOQL, Lightning Web Components and integrations.",
+   "Certifications signal credibility; Platform Developer I is the usual starting point.",
+   "Hands-on projects in a Developer Edition org matter as much as certificates."
+  ],
+  "sections": [
+   [
+    "Start with platform fundamentals",
+    "<p>Developers who understand objects, fields, relationships, profiles, permission sets and Flow make better design decisions — and know when <em>not</em> to write code. Many successful developers begin with admin work for exactly this reason.</p>"
+   ],
+   [
+    "Core developer skills",
+    "<ul>\n<li><strong>Apex</strong> — triggers, classes, async processing, governor limits and test classes.</li>\n<li><strong>SOQL/SOSL</strong> — efficient queries within platform limits.</li>\n<li><strong>Lightning Web Components</strong> — modern JavaScript-based UI.</li>\n<li><strong>Integrations</strong> — REST/SOAP APIs, named credentials and platform events.</li>\n<li><strong>DevOps</strong> — source control, scratch orgs and deployment pipelines.</li>\n</ul>"
+   ],
+   [
+    "Certifications worth earning",
+    "<p>Common progression: Administrator → Platform Developer I → Platform Developer II, with JavaScript Developer I for front-end depth. Architect-track credentials come later for those moving into solution or technical architecture.</p>"
+   ],
+   [
+    "How the career grows",
+    "<p>Developer → Senior Developer → Technical Lead → Solution or Technical Architect. Along the way, specializing in a cloud (Sales, Service, Experience, Commerce) or industry makes your profile easier to market.</p>\n<p>We've helped Salesforce developers sharpen resumes and land new roles — see how our <a href=\"/job-seekers\">profile marketing</a> works, or read our <a href=\"/blog/ats-friendly-it-resume-guide\">ATS resume guide</a>.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Do I need to be an admin before becoming a Salesforce developer?",
+    "It is not required, but admin knowledge of the data model, security and Flow makes developers far more effective, and many hiring managers expect it."
+   ],
+   [
+    "Which Salesforce certification should a developer get first?",
+    "Platform Developer I is the standard first developer certification, often after the Administrator certification."
+   ],
+   [
+    "Does CogniSoft place Salesforce developers?",
+    "Yes. We work with Salesforce professionals on resumes, profile marketing and placement, and we staff Salesforce developers for employers. Contact hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "website-development-cost-factors",
+  "seo_title": "What Affects Website Development Cost? | CogniSoft",
+  "title": "What Affects the Cost of Website Development for a Business?",
+  "desc": "The factors that drive website development cost — scope, design, CMS, integrations, content and ongoing maintenance — and how to plan your budget.",
+  "category": "Web & App Development",
+  "date": "2026-10-21",
+  "read": 6,
+  "answer": "Website development cost depends mainly on the number of pages and templates, how custom the design is, the platform or CMS, integrations such as CRMs or payments, who provides the content, SEO and performance requirements, and ongoing hosting and maintenance. A clear scope document is the best way to get accurate, comparable quotes.",
+  "takeaways": [
+   "Scope (pages, templates, features) is the biggest cost driver.",
+   "Custom design and integrations add more than extra pages do.",
+   "Budget for content, SEO setup and ongoing maintenance — not just the build.",
+   "A written scope makes quotes from different vendors comparable."
+  ],
+  "sections": [
+   [
+    "1. Scope and number of templates",
+    "<p>A five-page brochure site and a 200-page site with blog, careers and resource library are different projects. What matters more than page count is the number of unique <em>templates</em> — each needs design, development and testing.</p>"
+   ],
+   [
+    "2. Design approach",
+    "<p>Pre-built themes are fastest. A custom design system built around your brand takes longer but produces a distinctive, consistent site. Animations and interactive elements add further design and development effort.</p>"
+   ],
+   [
+    "3. Platform and CMS",
+    "<p>WordPress, headless CMS setups and static sites each have different build and maintenance profiles. Choose based on who will edit content, how often, and what integrations you need.</p>"
+   ],
+   [
+    "4. Integrations and features",
+    "<ul>\n<li>CRM and marketing automation (e.g. Salesforce, HubSpot)</li>\n<li>Booking, payments or e-commerce</li>\n<li>Job boards and applicant forms</li>\n<li>Member logins, portals and dashboards</li>\n</ul>"
+   ],
+   [
+    "5. Content, SEO and launch",
+    "<p>Copywriting, photography, migration of old content, redirects, technical SEO and analytics setup are often forgotten in early budgets. They matter for results.</p>"
+   ],
+   [
+    "6. Ongoing costs",
+    "<p>Hosting, domain, security updates, backups, and small improvements after launch. Plan for them from day one.</p>\n<p>Want a scoped estimate? Tell us about your project on our <a href=\"/it-services\">IT services page</a>.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Why do website quotes vary so much?",
+    "Vendors often assume different scopes, design levels and platforms. Sharing a written scope with page templates, features and integrations makes quotes comparable."
+   ],
+   [
+    "Is WordPress or a custom site better?",
+    "WordPress suits content-heavy sites edited by non-technical teams; custom or headless builds suit performance-critical sites or complex applications. The right choice depends on your editors and integrations."
+   ],
+   [
+    "Does CogniSoft build websites?",
+    "Yes — websites, web applications, mobile apps and CRM development. Email hr@cognisoftllc.com with your requirements."
+   ]
+  ]
+ },
+ {
+  "slug": "web-app-vs-mobile-app-what-to-build-first",
+  "seo_title": "Web App vs Mobile App: What to Build First? | CogniSoft",
+  "title": "Web App vs Mobile App: What Should You Build First?",
+  "desc": "How to decide between a web app, a native mobile app or a cross-platform app for your first product release — users, features, budget and speed.",
+  "category": "Web & App Development",
+  "date": "2026-10-16",
+  "read": 5,
+  "answer": "Build a web app first if your users work on desktops, you need to launch and iterate quickly, or you're validating an idea on a limited budget. Build a mobile app first if the product depends on device features like camera, GPS or push notifications, or users will engage on the go many times a day. Cross-platform frameworks are a middle path when you need both.",
+  "takeaways": [
+   "Start where your users already are — desk or phone.",
+   "Web apps are faster to ship and update; no app-store review.",
+   "Mobile apps win for device features and daily, on-the-go use.",
+   "Cross-platform frameworks let one team target iOS and Android."
+  ],
+  "sections": [
+   [
+    "Choose a web app first when…",
+    "<ul>\n<li>Users mainly work on laptops (B2B tools, dashboards, admin portals).</li>\n<li>You need to validate demand quickly and change features weekly.</li>\n<li>SEO and shareable links matter for acquisition.</li>\n</ul>"
+   ],
+   [
+    "Choose a mobile app first when…",
+    "<ul>\n<li>The core feature uses camera, location, sensors or offline access.</li>\n<li>Engagement depends on push notifications.</li>\n<li>Users interact briefly and frequently throughout the day.</li>\n</ul>"
+   ],
+   [
+    "Native vs cross-platform",
+    "<p>Native apps (Swift, Kotlin) offer the best performance and platform feel. Cross-platform frameworks such as React Native or Flutter share most code between iOS and Android, reducing cost and time for many business apps.</p>"
+   ],
+   [
+    "A practical path",
+    "<p>Many products start with a responsive web app or progressive web app (PWA), learn from real users, then add native mobile apps for the most engaged segment. Talk to our team about your <a href=\"/it-services\">web and mobile app development</a> plans.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Is a progressive web app (PWA) a good alternative to a mobile app?",
+    "For many use cases, yes. A PWA can be installed on the home screen and work offline, but it has more limited access to some device features and app-store visibility than native apps."
+   ],
+   [
+    "Is cross-platform development cheaper?",
+    "Usually, because one codebase targets both iOS and Android. Very performance-intensive or platform-specific apps may still benefit from native development."
+   ],
+   [
+    "Can CogniSoft build both web and mobile apps?",
+    "Yes. We design and build web applications and iOS/Android apps. Email hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "seo-aeo-geo-explained",
+  "seo_title": "SEO vs AEO vs GEO: Get Found in Google and AI Search",
+  "title": "SEO, AEO and GEO Explained: How to Get Found in Google and AI Search",
+  "desc": "What SEO, answer engine optimization (AEO) and generative engine optimization (GEO) mean, how they differ, and how to be visible in AI answers.",
+  "category": "Digital Marketing",
+  "date": "2026-10-12",
+  "read": 7,
+  "answer": "SEO (search engine optimization) helps your pages rank in traditional search results; AEO (answer engine optimization) structures content so it can be pulled into direct answers, featured snippets and voice results; GEO (generative engine optimization) makes your brand and content easy for AI assistants to understand, trust and cite. All three rely on helpful, well-structured, accurate content with clear entities and technical health.",
+  "takeaways": [
+   "SEO earns rankings; AEO earns direct answers; GEO earns citations in AI responses.",
+   "Lead each page or section with a concise, direct answer.",
+   "Use structured data (Organization, FAQ, Article) and consistent business details.",
+   "Original, expert content and clear authorship build trust with all three."
+  ],
+  "sections": [
+   [
+    "SEO: the foundation",
+    "<p>Search engine optimization covers technical health (crawlable pages, fast load, mobile-friendly, clean URLs, sitemaps), on-page relevance (titles, headings, content that matches intent) and authority (links and mentions from reputable sites).</p>"
+   ],
+   [
+    "AEO: be the answer",
+    "<p>Answer engine optimization focuses on questions. Put a two- to three-sentence answer directly under a question-style heading, use lists and tables for steps and comparisons, and add FAQ sections with FAQPage structured data. This format is easy for featured snippets and voice assistants to quote.</p>"
+   ],
+   [
+    "GEO: be cited by AI assistants",
+    "<p>Generative engines summarize information from many sources. To be included and cited:</p>\n<ul>\n<li>State facts clearly and consistently — company name, services, location, contact details.</li>\n<li>Publish original expertise: process explanations, checklists, real examples.</li>\n<li>Use descriptive headings and short, self-contained paragraphs that make sense when quoted alone.</li>\n<li>Keep structured data and an <code>llms.txt</code> summary that describe who you are and what you offer.</li>\n<li>Earn mentions on reputable third-party sites, directories and reviews.</li>\n</ul>"
+   ],
+   [
+    "A practical checklist",
+    "<ol>\n<li>Unique title and meta description on every page.</li>\n<li>One H1, logical H2/H3 structure, descriptive internal links.</li>\n<li>Direct answer paragraph at the top of key pages and posts.</li>\n<li>FAQ section with structured data where questions are common.</li>\n<li>Organization/LocalBusiness schema with consistent name, address and phone.</li>\n<li>XML sitemap, robots.txt and fast, mobile-friendly pages.</li>\n<li>Fresh content that demonstrates first-hand experience.</li>\n</ol>\n<p>This website was built with these principles. Want the same for yours? See our <a href=\"/it-services#marketing\">digital marketing services</a>.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "What is the difference between AEO and GEO?",
+    "AEO targets direct answers in search features and voice assistants, usually by formatting content as clear question-and-answer pairs. GEO targets generative AI assistants that write answers from multiple sources, aiming for your brand and content to be understood, trusted and cited."
+   ],
+   [
+    "Does SEO still matter with AI search?",
+    "Yes. AI assistants and answer engines draw heavily on content that is already crawlable, well-structured and authoritative, which is exactly what SEO builds."
+   ],
+   [
+    "Does CogniSoft offer SEO, AEO and GEO services?",
+    "Yes, as part of our digital marketing services alongside paid media, social and content. Email hr@cognisoftllc.com."
+   ]
+  ]
+ },
+ {
+  "slug": "it-onboarding-background-check-documentation",
+  "seo_title": "IT Job Background Checks & Onboarding: What to Expect",
+  "title": "Background Checks and Onboarding Documents for New IT Hires: What to Expect",
+  "desc": "A guide for IT professionals on the background check and onboarding process after an offer — common checks, documents to prepare and how to avoid delays.",
+  "category": "Career Advice",
+  "date": "2026-10-08",
+  "read": 5,
+  "answer": "After accepting an IT job offer, expect identity and employment-eligibility verification, an employment history check, education verification, and sometimes criminal, credit or drug screening depending on the employer and role. Prepare accurate dates, references, degree details and identity documents in advance, and keep your resume consistent with what you submit.",
+  "takeaways": [
+   "Checks typically cover identity, work eligibility, employment history and education.",
+   "Inconsistent dates between your resume and forms are a common cause of delays.",
+   "Prepare documents and reference contacts before you accept an offer.",
+   "Respond to verification emails quickly — they often have deadlines."
+  ],
+  "sections": [
+   [
+    "Common checks",
+    "<ul>\n<li><strong>Identity and work eligibility</strong> — required for every hire.</li>\n<li><strong>Employment verification</strong> — confirms employers, titles and dates.</li>\n<li><strong>Education verification</strong> — confirms degrees and institutions.</li>\n<li><strong>Criminal, credit or drug screening</strong> — depends on employer, client and role.</li>\n<li><strong>Reference checks</strong> — conversations with former managers or colleagues.</li>\n</ul>"
+   ],
+   [
+    "Documents to prepare",
+    "<ol>\n<li>Government-issued identification as requested by the employer.</li>\n<li>Exact start and end dates (month and year) for every previous role.</li>\n<li>HR contact details for past employers, where available.</li>\n<li>Degree certificates and transcripts if requested.</li>\n<li>Two or three references who have agreed to be contacted.</li>\n</ol>"
+   ],
+   [
+    "Avoiding delays",
+    "<p>Make sure your resume, application form and LinkedIn profile show the same dates and titles. If something is complicated — a company that was acquired, a contract through an agency — explain it up front. Check your email and spam folder daily during this period.</p>\n<p>Onboarding, documentation assistance and background-check guidance are the final steps of our <a href=\"/job-seekers\">placement roadmap</a>.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "How long does a background check take?",
+    "It varies by employer and the checks involved. Simple identity and employment checks can be quick, while international education or employment verification can take longer."
+   ],
+   [
+    "What causes background check delays?",
+    "Mismatched dates or titles, unreachable past employers, missing documents and slow responses to verification requests are the most common causes."
+   ],
+   [
+    "Does CogniSoft help with onboarding paperwork?",
+    "Yes. Onboarding and documentation assistance and background-check guidance are part of our placement program."
+   ]
+  ]
+ },
+ {
+  "slug": "portfolio-website-custom-domain-it-professionals",
+  "seo_title": "Portfolio Website With a Custom Domain for IT Pros | CogniSoft",
+  "title": "Why IT Professionals Need a Portfolio Website With a Custom Domain",
+  "desc": "How a personal portfolio website on your own domain helps developers, designers and analysts stand out — what to include and how to set it up.",
+  "category": "Career Advice",
+  "date": "2026-10-03",
+  "read": 5,
+  "answer": "A portfolio website on a custom domain gives recruiters one professional place to see your projects, skills and results, which a resume alone can't show. Include a short introduction, three to six case studies with your role and outcomes, your tech stack, links to code or demos, your resume, and clear contact details.",
+  "takeaways": [
+   "A portfolio shows proof of work; a resume only describes it.",
+   "A custom domain (yourname.com) looks professional and is easy to share.",
+   "Quality beats quantity — three to six strong case studies are enough.",
+   "Keep it fast, mobile-friendly and updated."
+  ],
+  "sections": [
+   [
+    "What to include",
+    "<ul>\n<li><strong>Intro:</strong> who you are, what you specialize in, what you're looking for.</li>\n<li><strong>Case studies:</strong> problem, your role, technologies, outcome — with screenshots.</li>\n<li><strong>Skills:</strong> grouped by category (languages, frameworks, cloud, tools).</li>\n<li><strong>Links:</strong> GitHub, live demos, LinkedIn, downloadable resume.</li>\n<li><strong>Contact:</strong> email and a simple form.</li>\n</ul>"
+   ],
+   [
+    "Why the custom domain matters",
+    "<p>Your own domain is memorable, looks credible on a resume and email signature, and stays yours even if you change hosting platforms. Pair it with a professional email address on the same domain for an extra polish.</p>"
+   ],
+   [
+    "Portfolios for non-developers",
+    "<p>Analysts can show dashboards and case write-ups; QA engineers can show test strategies and automation frameworks; project managers can show delivery stories with outcomes. Every IT role has something to demonstrate.</p>\n<p>Portfolio building with a custom domain is one of our <a href=\"/job-seekers\">career services</a>.</p>"
+   ]
+  ],
+  "faqs": [
+   [
+    "Do recruiters actually look at portfolios?",
+    "Many do, especially for development, design, data and analytics roles, because a portfolio lets them verify skills before an interview."
+   ],
+   [
+    "How many projects should be in a portfolio?",
+    "Three to six well-explained projects are usually more effective than a long list of small ones."
+   ],
+   [
+    "Can CogniSoft build my portfolio website?",
+    "Yes. Portfolio building with a custom domain is included in our career services for IT professionals. Email hr@cognisoftllc.com."
+   ]
+  ]
+ }
+]
