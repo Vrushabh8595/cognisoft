@@ -7,8 +7,8 @@ const FALLBACK_ENDPOINT = `https://formsubmit.co/ajax/${HR_EMAIL}`;
 const INTERESTS = [
   "Hire IT talent (staffing)",
   "Job seeker – career services & placement",
-  "Web / app development",
-  "Digital marketing",
+  "International student – OPT / STEM OPT placement",
+  "Training & interview preparation",
   "Other",
 ];
 const EMPTY = { name: "", email: "", phone: "", company: "", interest: "", message: "", website: "" };

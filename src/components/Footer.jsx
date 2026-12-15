@@ -3,12 +3,12 @@ export default function Footer() {
 <footer className="footer">
   <div className="container footer-grid">
     <div>
-      <a className="logo" href="/"><img alt="CogniSoft – IT Consulting & IT Services" height={58} loading="lazy" src="/logo-dark.svg" width={180} /></a>
-      <p>IT staffing, placement and IT services — helping people and companies thrive in the ever-evolving IT landscape.</p>
+      <a className="logo" href="/"><img alt="CogniSoft – IT Staffing & Job Placement" height={58} loading="lazy" src="/logo-dark.svg" width={180} /></a>
+      <p>IT staffing for US employers and career placement for IT professionals — matching the right people to the right roles.</p>
       <address className="f-addr"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" /><circle cx={12} cy={10} r="2.5" /></svg><a href="https://www.google.com/maps/search/?api=1&query=30+N+Gould+St+Ste+4000+Sheridan+WY+82801" rel="noopener" target="_blank">30 N Gould St. Ste. 4000<br />Sheridan, Wyoming 82801</a></address>
     </div>
     <div><h2 className="h5">Company</h2><a href="/about">About us</a><a href="/blog">Blog</a><a href="/contact">Contact</a></div>
-    <div><h2 className="h5">Services</h2><a href="/staffing">IT staffing for employers</a><a href="/job-seekers">Job seekers &amp; placement</a><a href="/it-services">Web &amp; app development</a><a href="/it-services#marketing">Digital marketing</a></div>
+    <div><h2 className="h5">Services</h2><a href="/staffing">IT staffing for employers</a><a href="/job-seekers">Job seekers &amp; placement</a><a href="/job-seekers#students">OPT &amp; international students</a><a href="/staffing#specialties">Roles we recruit for</a></div>
     <div><h2 className="h5">Contact</h2>
       <a href="mailto:hr@cognisoftllc.com">hr@cognisoftllc.com</a>
       <a href="tel:+13075290408">+1 (307) 529-0408</a>

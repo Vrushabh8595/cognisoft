@@ -7,7 +7,6 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Staffing from "./pages/Staffing.jsx";
 import JobSeekers from "./pages/JobSeekers.jsx";
-import ItServices from "./pages/ItServices.jsx";
 import Contact from "./pages/Contact.jsx";
 import Blog from "./pages/Blog.jsx";
 import Post from "./pages/Post.jsx";
@@ -87,7 +86,6 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/staffing" element={<Staffing />} />
           <Route path="/job-seekers" element={<JobSeekers />} />
-          <Route path="/it-services" element={<ItServices />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<Post />} />

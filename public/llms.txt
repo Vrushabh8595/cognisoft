@@ -1,21 +1,21 @@
 # CogniSoft LLC
 
-> CogniSoft LLC is a US IT staffing and IT services company located at 30 N Gould St. Ste. 4000, Sheridan, Wyoming 82801. It helps employers hire IT talent (contract, contract-to-hire, direct hire, dedicated teams), prepares and places IT professionals through career services, and provides web and mobile app development, CRM development and digital marketing (SEO, AEO, GEO, paid media, social, content).
+> CogniSoft LLC is a US IT staffing and job placement company located at 30 N Gould St. Ste. 4000, Sheridan, Wyoming 82801. It helps employers hire IT talent (contract, contract-to-hire, direct hire, project-based teams) and prepares and places IT professionals — including international students on F-1 OPT and STEM OPT — through an 8-step preparation-to-placement program.
 
 Contact: hr@cognisoftllc.com · +1 (307) 529-0408 · 30 N Gould St. Ste. 4000, Sheridan, Wyoming 82801
 
 ## Main pages
-- [Home](https://cognisoftllc.com/): overview of IT staffing, career services and IT services
+- [Home](https://cognisoftllc.com/): overview of IT staffing for employers and job placement for IT professionals
 - [About](https://cognisoftllc.com/about): mission, values and approach
-- [IT Staffing for employers](https://cognisoftllc.com/staffing): contract, contract-to-hire, direct hire, dedicated teams; roles filled
-- [Job Seekers](https://cognisoftllc.com/job-seekers): 8-step preparation-to-placement roadmap; resume, LinkedIn, training, profile marketing, portfolio, interview assistance
-- [IT Services](https://cognisoftllc.com/it-services): websites, web apps, mobile apps, software, CRM, UI/UX; SEO/AEO/GEO, PPC, social, content, analytics
+- [IT Staffing for employers](https://cognisoftllc.com/staffing): contract, contract-to-hire, direct hire, project teams; talent specialties; how candidates are screened
+- [Job Seekers](https://cognisoftllc.com/job-seekers): 8-step preparation-to-placement roadmap; resume and LinkedIn rebuild, skill training, recruiter-led job marketing, interview coaching; OPT/STEM OPT, graduates and career changers
 - [Contact](https://cognisoftllc.com/contact): email, phone, address and contact form
 
 ## Key facts
-- Staffing models: contract, contract-to-hire, direct hire, dedicated managed teams
+- Staffing models: contract, contract-to-hire, direct hire, project-based teams
 - Roles: software engineers, Java/.NET, Salesforce developers, data analysts/scientists/engineers, business analysts, IT project managers, QA/test automation, DevOps & cloud, front-end/React, cybersecurity, Scrum Masters, UI/UX designers
-- Career services: resume preparation (ATS-friendly), industrial technical training, LinkedIn optimization, profile marketing, portfolio with custom domain, interview assistance and mock interviews
+- Career services: ATS-friendly resume rebuild, skill-gap training with mentors, LinkedIn makeover, recruiter-led job marketing, personal portfolio page, mock interviews and coaching, offer, onboarding and background-check support
+- Candidates served: F-1 OPT and STEM OPT students, recent graduates, career changers, experienced IT professionals
 - Customer rating: 5.0/5 from placed professionals (testimonials on site)
 
 ## Blog
@@ -26,8 +26,5 @@ Contact: hr@cognisoftllc.com · +1 (307) 529-0408 · 30 N Gould St. Ste. 4000, S
 - [How Long Does It Take to Hire a Software Developer — and How to Speed It Up](https://cognisoftllc.com/blog/how-long-to-hire-software-developer): Hiring a software developer typically takes several weeks from opening the role to the start date, with most delay coming from unclear requirements, slow scheduling between interview rounds, and notice periods. You can speed it up with a precise job brief, a short structured interview loop, fast feedback, and a staffing partner who already has screened candidates.
 - [Data Analyst vs Data Scientist vs Data Engineer: Roles, Skills and Career Paths](https://cognisoftllc.com/blog/data-analyst-vs-data-scientist-vs-data-engineer): Data engineers build and maintain the pipelines and platforms that move and store data; data analysts query and visualize that data to answer business questions; data scientists use statistics and machine learning to make predictions and build models. Analysts focus on SQL and BI tools, engineers on Python, SQL and cloud data platforms, and scientists on Python, statistics and ML.
 - [Salesforce Developer Career Path: Skills, Certifications and Roles](https://cognisoftllc.com/blog/salesforce-developer-career-path): To become a Salesforce developer, learn the platform as an admin first, then Apex, SOQL and Lightning Web Components, earn the Platform Developer I certification, and build hands-on projects in a free Developer Edition org. Careers typically progress from developer to senior developer, technical lead and Salesforce architect.
-- [What Affects the Cost of Website Development for a Business?](https://cognisoftllc.com/blog/website-development-cost-factors): Website development cost depends mainly on the number of pages and templates, how custom the design is, the platform or CMS, integrations such as CRMs or payments, who provides the content, SEO and performance requirements, and ongoing hosting and maintenance. A clear scope document is the best way to get accurate, comparable quotes.
-- [Web App vs Mobile App: What Should You Build First?](https://cognisoftllc.com/blog/web-app-vs-mobile-app-what-to-build-first): Build a web app first if your users work on desktops, you need to launch and iterate quickly, or you're validating an idea on a limited budget. Build a mobile app first if the product depends on device features like camera, GPS or push notifications, or users will engage on the go many times a day. Cross-platform frameworks are a middle path when you need both.
-- [SEO, AEO and GEO Explained: How to Get Found in Google and AI Search](https://cognisoftllc.com/blog/seo-aeo-geo-explained): SEO (search engine optimization) helps your pages rank in traditional search results; AEO (answer engine optimization) structures content so it can be pulled into direct answers, featured snippets and voice results; GEO (generative engine optimization) makes your brand and content easy for AI assistants to understand, trust and cite. All three rely on helpful, well-structured, accurate content with clear entities and technical health.
 - [Background Checks and Onboarding Documents for New IT Hires: What to Expect](https://cognisoftllc.com/blog/it-onboarding-background-check-documentation): After accepting an IT job offer, expect identity and employment-eligibility verification, an employment history check, education verification, and sometimes criminal, credit or drug screening depending on the employer and role. Prepare accurate dates, references, degree details and identity documents in advance, and keep your resume consistent with what you submit.
 - [Why IT Professionals Need a Portfolio Website With a Custom Domain](https://cognisoftllc.com/blog/portfolio-website-custom-domain-it-professionals): A portfolio website on a custom domain gives recruiters one professional place to see your projects, skills and results, which a resume alone can't show. Include a short introduction, three to six case studies with your role and outcomes, your tech stack, links to code or demos, your resume, and clear contact details.

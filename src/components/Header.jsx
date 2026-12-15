@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 
-const NAV = [["/", "Home"], ["/about", "About"], ["/staffing", "Staffing"], ["/job-seekers", "Job Seekers"], ["/it-services", "IT Services"], ["/blog", "Blog"]];
+const NAV = [["/", "Home"], ["/about", "About"], ["/staffing", "Staffing"], ["/job-seekers", "Job Seekers"], ["/blog", "Blog"]];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -17,7 +17,7 @@ export default function Header() {
   return (
     <header className={`header${scrolled ? " scrolled" : ""}`} id="top">
       <div className="container header-inner">
-        <Link to="/" className="logo" aria-label="CogniSoft home"><img src="/logo-dark.svg" alt="CogniSoft – IT Consulting & IT Services" width="160" height="51" /></Link>
+        <Link to="/" className="logo" aria-label="CogniSoft home"><img src="/logo-dark.svg" alt="CogniSoft – IT Staffing & Job Placement" width="160" height="51" /></Link>
         <nav className={`nav${open ? " open" : ""}`} id="nav" aria-label="Main">
           {NAV.map(([to, label]) => (
             <NavLink key={to} to={to} end={to === "/"} className={isActive(to) ? "active" : undefined} aria-current={isActive(to) ? "page" : undefined}>{label}</NavLink>

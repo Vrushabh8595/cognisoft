@@ -10,7 +10,7 @@ const { render, routes } = await import(pathToFileURL(path.join(root, "dist-serv
 
 const NOT_FOUND_HEAD = `<title>Page not found | CogniSoft LLC</title>
   <meta name="robots" content="noindex, follow" />
-  <meta name="description" content="The page you're looking for doesn't exist. Explore CogniSoft's IT staffing, software development and digital marketing services." />
+  <meta name="description" content="The page you're looking for doesn't exist. Explore CogniSoft's IT staffing and job placement services." />
   <meta name="theme-color" content="#0878F5" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />

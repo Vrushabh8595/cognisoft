@@ -5,8 +5,8 @@ import { ARROW } from "../components/PostCard.jsx";
 const LINKS = [
   ["/staffing", "IT Staffing", "Hire contract, contract-to-hire or direct-hire IT talent."],
   ["/job-seekers", "Job Seekers", "Resume, training, interviews and placement."],
-  ["/it-services", "Software & Marketing", "Web, apps, CRM, SEO, AEO and paid media."],
-  ["/blog", "Blog", "Guides on IT careers, hiring and digital growth."],
+  ["/about", "About CogniSoft", "Who we are and how we work with both sides."],
+  ["/blog", "Blog", "Guides on IT careers, job search and hiring."],
 ];
 
 export default function NotFound() {

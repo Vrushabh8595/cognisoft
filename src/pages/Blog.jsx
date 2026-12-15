@@ -12,14 +12,14 @@ export default function Blog() {
       <div className="ph-copy">
         <nav aria-label="Breadcrumb" className="crumbs reveal"><a href="/">Home</a><span>/</span><b>Blog</b></nav>
         <span className="ph-eyebrow reveal">CogniSoft blog</span>
-        <h1 className="reveal">Insights on IT careers, hiring and digital growth.</h1>
+        <h1 className="reveal">Insights on IT careers, job search and hiring.</h1>
         <p className="ph-lead reveal">Practical guides from our recruiters, developers and marketers — for IT professionals, hiring managers and business owners.</p>
         <div className="hero-ctas reveal">
           <a className="btn btn-primary" href="#posts">Browse articles <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           <a className="btn btn-outline-light" href="tel:+13075290408">+1 (307) 529-0408</a>
         </div>
       </div>
-      <div className="ph-card reveal"><div className="ph-card-top"><span className="sc-ico s1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" /></svg></span><b>CogniSoft blog</b></div><ul><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>Career advice for IT pros</li><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>Hiring &amp; staffing guides</li><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>Web &amp; app development</li><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>SEO, AEO &amp; GEO marketing</li></ul>
+      <div className="ph-card reveal"><div className="ph-card-top"><span className="sc-ico s1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" /></svg></span><b>CogniSoft blog</b></div><ul><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>Career advice for IT pros</li><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>Hiring &amp; staffing guides</li><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>OPT &amp; early-career tips</li><li><span className="pc-ck"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" /></svg></span>IT interview preparation</li></ul>
         <a className="ph-mail" href="mailto:hr@cognisoftllc.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16v12H4z M4 7l8 6 8-6" /></svg>hr@cognisoftllc.com</a></div>
     </div>
   </section>
@@ -30,8 +30,8 @@ export default function Blog() {
   <section className="cta-band">
     <div className="container cta-inner reveal">
       <div>
-        <h2>Have a staffing need or a project in mind?</h2>
-        <p>Email us anytime at <a href="mailto:hr@cognisoftllc.com">hr@cognisoftllc.com</a> — for hiring, career services, web/app development or digital marketing.</p>
+        <h2>Hiring for an IT role, or looking for your next one?</h2>
+        <p>Email us anytime at <a href="mailto:hr@cognisoftllc.com">hr@cognisoftllc.com</a> — whether you need a shortlist of vetted IT candidates or a recruiter in your corner for the job search.</p>
       </div>
       <a className="btn btn-white" href="mailto:hr@cognisoftllc.com">Email hr@cognisoftllc.com</a>
     </div>
@@ -48,7 +48,7 @@ export default function Blog() {
         <a className="info-row" href="https://www.google.com/maps/search/?api=1&query=30+N+Gould+St+Ste+4000+Sheridan+WY+82801" rel="noopener" target="_blank"><span className="i-ico"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" /><circle cx={12} cy={10} r="2.5" /></svg></span><span><small>Office</small><b>30 N Gould St. Ste. 4000<br />Sheridan, Wyoming 82801</b></span></a>
         <div className="help-list">
           <span>We help with:</span>
-          <span className="tag">IT staffing</span><span className="tag">Job placement</span><span className="tag">Web &amp; apps</span><span className="tag">Digital marketing</span>
+          <span className="tag">Contract staffing</span><span className="tag">Direct hire</span><span className="tag">Career coaching</span><span className="tag">Job placement</span>
         </div>
       </div>
       <ContactForm />

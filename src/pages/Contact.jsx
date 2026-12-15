@@ -12,7 +12,7 @@ export default function Contact() {
         <nav aria-label="Breadcrumb" className="crumbs reveal"><a href="/">Home</a><span>/</span><b>Contact</b></nav>
         <span className="ph-eyebrow reveal">Contact us</span>
         <h1 className="reveal">Let's start a conversation.</h1>
-        <p className="ph-lead reveal">For IT staffing, job placement, software development or digital marketing — reach us any way you like.</p>
+        <p className="ph-lead reveal">Hiring IT talent or searching for your next IT role? Reach our recruiting team any way you like.</p>
         <div className="hero-ctas reveal">
           <a className="btn btn-primary" href="#contact">Talk to our team <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           <a className="btn btn-outline-light" href="tel:+13075290408">+1 (307) 529-0408</a>
@@ -43,7 +43,7 @@ export default function Contact() {
         <a className="info-row" href="https://www.google.com/maps/search/?api=1&query=30+N+Gould+St+Ste+4000+Sheridan+WY+82801" rel="noopener" target="_blank"><span className="i-ico"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" /><circle cx={12} cy={10} r="2.5" /></svg></span><span><small>Office</small><b>30 N Gould St. Ste. 4000<br />Sheridan, Wyoming 82801</b></span></a>
         <div className="help-list">
           <span>We help with:</span>
-          <span className="tag">IT staffing</span><span className="tag">Job placement</span><span className="tag">Web &amp; apps</span><span className="tag">Digital marketing</span>
+          <span className="tag">Contract staffing</span><span className="tag">Direct hire</span><span className="tag">Career coaching</span><span className="tag">Job placement</span>
         </div>
       </div>
       <ContactForm />
@@ -60,7 +60,7 @@ export default function Contact() {
   <section className="section faq-sec">
     <div className="container faq-wrap">
       <div className="section-head reveal"><span className="eyebrow">FAQ</span><h2>Frequently asked questions</h2></div>
-      <div className="faqs"><details className="faq reveal"><summary><h3>What is CogniSoft's email address?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p><a href="mailto:hr@cognisoftllc.com">hr@cognisoftllc.com</a> — for staffing, career services, web and app development and digital marketing enquiries.</p></div></details><details className="faq reveal"><summary><h3>What is CogniSoft's phone number?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p>+1 (307) 529-0408</p></div></details><details className="faq reveal"><summary><h3>Where is the CogniSoft office?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p>30 N Gould St. Ste. 4000, Sheridan, Wyoming 82801</p></div></details><details className="faq reveal"><summary><h3>How quickly will I hear back?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p>We typically respond within one business day.</p></div></details></div>
+      <div className="faqs"><details className="faq reveal"><summary><h3>What is CogniSoft's email address?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p><a href="mailto:hr@cognisoftllc.com">hr@cognisoftllc.com</a> — for hiring requirements and job-search enquiries.</p></div></details><details className="faq reveal"><summary><h3>What is CogniSoft's phone number?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p>+1 (307) 529-0408</p></div></details><details className="faq reveal"><summary><h3>Where is the CogniSoft office?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p>30 N Gould St. Ste. 4000, Sheridan, Wyoming 82801</p></div></details><details className="faq reveal"><summary><h3>How quickly will I hear back?</h3><span aria-hidden="true" className="faq-ico" /></summary><div className="faq-a"><p>We typically respond within one business day.</p></div></details></div>
     </div>
   </section>
 

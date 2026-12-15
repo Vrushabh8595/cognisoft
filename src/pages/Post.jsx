@@ -35,7 +35,7 @@ export default function Post() {
               <h1 itemProp="headline">{p.title}</h1>
               <p className="ph-lead" itemProp="description">{p.desc}</p>
               <div className="post-meta">
-                <span className="author"><img src="/icon.svg" alt="" width="36" height="36" /><span><b itemProp="author">CogniSoft Team</b><small>IT staffing &amp; IT services experts</small></span></span>
+                <span className="author"><img src="/icon.svg" alt="" width="36" height="36" /><span><b itemProp="author">CogniSoft Team</b><small>IT recruiting &amp; career placement team</small></span></span>
                 <span>Published <time dateTime={p.date} itemProp="datePublished">{fmtDate(p.date)}</time></span>
                 <span>{p.read} min read</span>
               </div>
@@ -57,7 +57,7 @@ export default function Post() {
               ))}
             </section>
             <div className="post-cta">
-              <div><h2>Need help with this?</h2><p>Talk to CogniSoft about IT staffing, career services, web &amp; app development or digital marketing. Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> or call {PHONE}.</p></div>
+              <div><h2>Need help with this?</h2><p>Talk to CogniSoft about hiring IT talent or getting placed in your next IT role. Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> or call {PHONE}.</p></div>
               <Link to="/contact" className="btn btn-white">Contact us {ARROW}</Link>
             </div>
             <div className="share"><span>Share:</span>

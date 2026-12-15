@@ -17,7 +17,7 @@ function rateLimited(ip) {
   return list.length > 5;
 }
 
-const INTERESTS = ["Hire IT talent (staffing)", "Job seeker – career services & placement", "Web / app development", "Digital marketing", "Other"];
+const INTERESTS = ["Hire IT talent (staffing)", "Job seeker – career services & placement", "International student – OPT / STEM OPT placement", "Training & interview preparation", "Other"];
 const clip = (v, n) => String(v ?? "").trim().slice(0, n);
 
 app.get("/api/health", async (_req, res) => {
